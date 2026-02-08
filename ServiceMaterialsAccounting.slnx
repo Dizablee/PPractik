@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ServiceMaterialsAccounting.Tests/ServiceMaterialsAccounting.Tests.csproj" Id="41e53caf-0e5e-438b-8eeb-66bde4835031" />
+  <Project Path="ServiceMaterialsAccounting.csproj" />
+</Solution>
